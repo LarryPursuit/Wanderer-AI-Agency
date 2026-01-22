@@ -1,7 +1,7 @@
 
   # AI Agency Landing Page
 
-  This is a code bundle for AI Agency Landing Page. The original project is available at https://www.figma.com/design/NejpAg7BHxjfG39RDr6T6h/AI-Agency-Landing-Page.
+  
 
   ## Running the code
 
