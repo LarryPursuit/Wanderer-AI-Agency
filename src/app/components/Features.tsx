@@ -23,7 +23,7 @@ export function Features() {
           <div className="relative group">
             <div className="rounded-3xl overflow-hidden shadow-2xl shadow-purple-500/30 border-4 border-white dark:border-purple-500/30 transform group-hover:-rotate-2 transition-transform duration-300">
               <ImageWithFallback
-                src="/public/assetsimages/Anime Aesthetic App.png"
+                src="/public/assets/images/Anime Aesthetic App.png"
                 alt="AI Automation"
                 className="w-full h-auto"
               />
