@@ -73,7 +73,7 @@ export function Hero() {
           <div className="relative">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-purple-500/30 border-4 border-white dark:border-purple-500/30 transform hover:rotate-2 transition-transform duration-300">
               <ImageWithFallback
-                src="/src/assets/images/ChatGPT Image Jan 21 2026 from Anime Aesthetic App.png"
+                src="/public/images/ChatGPT Image Jan 21 2026 from Anime Aesthetic App.png"
                 alt="AI Technology"
                 className="w-full h-auto"
               />
